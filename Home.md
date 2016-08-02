@@ -4,7 +4,7 @@
 *"Because whatever happens inside that container is black magic to me..."*
 ___
 ### Description
-HIVE is a user-friendly master-slave batch-queue system designed to be attached to docker images containing Fermilab experiment software. One method of implementing this system is to put both the worker and master code into one image and selecting a startup script will determine the container's role, however this may not be feasible for some implementations.
+HIVE is a user-friendly master-slave batch-queue system designed to be attached to docker images containing Fermilab experiment software. One method of implementing this system is to put both the worker and master code into one image and selecting the corresponding startup script will assign the container a role, however this may not be feasible for some implementations.
 
 Hive is built with:
 
