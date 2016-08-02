@@ -6,12 +6,14 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 
 1. Start The Container
   1. Start a **new** docker container:
+
 		$ docker run -itv /data:/data wghilliard/lariatsoft
 			# Note: The '-v /data:/data' is the volume mount point,
 			# syntax is as follows '-v <source>:<docker_destination>'
 
 	OR
   1. Start an **existing** docker container:
+
 		$ docker ps -a
 		$ docker start CONTAINER_ID
 		$ docker attach CONTAINER_ID`
