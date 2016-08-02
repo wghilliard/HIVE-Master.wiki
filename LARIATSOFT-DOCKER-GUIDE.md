@@ -1,5 +1,4 @@
-LARIATSOFT DOCKER GUIDE
-Author: <grsn.hilliard{at}gmail.com>
+Author: grsn.hilliard{at}gmail.com
 
 Docker User Guide: https://docs.docker.com/engine/userguide/
 Docker Quick Reference: https://docs.docker.com/engine/reference/run/
