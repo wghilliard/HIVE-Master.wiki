@@ -15,15 +15,22 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
   1. Start an **existing** docker container:
 
 		$ docker ps -a
+
 		$ docker start CONTAINER_ID
+
 		$ docker attach CONTAINER_ID`
+
 
 2. Setup Lariatsoft Enviournment:
 
 	$ cd /products
+
 	$ source setup
+
 	$ setup gitflow
+
 	$ setup mrb
+
 	$ setup ninja v1_6_0a
 	$ setup lariatsoft v04_35_00 -q e9:prof
 	$ source ./dev/localProducts_lariatsoft_v04_35_00_e9_prof/setup
