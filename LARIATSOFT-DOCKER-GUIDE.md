@@ -8,13 +8,12 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 			# syntax is as follows '-v <source>:<docker_destination>'
 
 	OR
-
-	1.) Start an **existing** docker container:
+  1. Start an **existing** docker container:
 		$ docker ps -a
 		$ docker start CONTAINER_ID
 		$ docker attach CONTAINER_ID`
 
-2.) Setup Lariatsoft Enviournment:
+2. Setup Lariatsoft Enviournment:
 	$ cd /products
 	$ source setup
 	$ setup gitflow
@@ -23,7 +22,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 	$ setup lariatsoft v04_35_00 -q e9:prof
 	$ source ./dev/localProducts_lariatsoft_v04_35_00_e9_prof/setup
 
-3.) (Optional) Make an out directory:
+3. (Optional) Make an out directory:
 	$ mkdir /data/<user_name>/out
 		# Note: The directory will change if the mount volume specified eariler is changed.
 
