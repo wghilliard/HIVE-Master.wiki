@@ -1,6 +1,9 @@
 Docker User Guide: https://docs.docker.com/engine/userguide/
 Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 
+---
+###Install
+
 1. Start The Container
   1. Start a **new** docker container:
 		$ docker run -itv /data:/data wghilliard/lariatsoft
@@ -26,7 +29,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 	$ mkdir /data/<user_name>/out
 		# Note: The directory will change if the mount volume specified eariler is changed.
 
-GENERAL NOTES:
+###GENERAL NOTES:
 - Data transfer into and out of the docker container is most easily done via the mount point, however scp is also and option. https://docs.docker.com/machine/reference/scp/
 - Docker containers by default have access to all system resources, however constraints can be added. https://docs.docker.com/engine/reference/run/#runtime-constraints-on-resources
 
