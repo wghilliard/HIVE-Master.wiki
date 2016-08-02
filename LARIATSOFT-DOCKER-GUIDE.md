@@ -19,6 +19,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 		$ docker attach CONTAINER_ID`
 
 2. Setup Lariatsoft Enviournment:
+
 	$ cd /products
 	$ source setup
 	$ setup gitflow
@@ -28,6 +29,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 	$ source ./dev/localProducts_lariatsoft_v04_35_00_e9_prof/setup
 
 3. (Optional) Make an out directory:
+
 	$ mkdir /data/<user_name>/out
 		# Note: The directory will change if the mount volume specified eariler is changed.
 
