@@ -39,7 +39,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 
 3. (Optional) Make an out directory:
 
-	$ mkdir /data/<user_name>/out
+	$ mkdir /data/$USER/out
 		# Note: The directory will change if the mount volume specified eariler is changed.
 
 ###GENERAL NOTES:
