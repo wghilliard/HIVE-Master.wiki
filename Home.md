@@ -1,4 +1,4 @@
-# HIVE-Master
+# Name: HIVE-Master
 ##### High Incantation Velocity for Experiments #####
 *"Because whatever happens inside that container is black magic to me..."*
 ___
