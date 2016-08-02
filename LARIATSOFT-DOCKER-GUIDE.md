@@ -2,7 +2,6 @@ Docker User Guide: https://docs.docker.com/engine/userguide/
 Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 
 1). Start The Container
-	
 	1.) Start a **new** docker container:
 		$ docker run -itv /data:/data wghilliard/lariatsoft
 			# Note: The '-v /data:/data' is the volume mount point,
