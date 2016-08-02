@@ -2,7 +2,7 @@ Docker User Guide: https://docs.docker.com/engine/userguide/
 Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 
 1).
-	a.) Start a new docker container:
+	`a.) Start a new docker container:
 		$ docker run -itv /data:/data wghilliard/lariatsoft
 			# Note: The '-v /data:/data' is the volume mount point, syntax is as follows '-v <source>:<docker_destination>'
 
@@ -11,7 +11,7 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 	b.) Start an existing docker container:
 		$ docker ps -a
 		$ docker start CONTAINER_ID
-		$ docker attach CONTAINER_ID
+		$ docker attach CONTAINER_ID`
 
 2.) Setup Lariatsoft Enviournment:
 	$ cd /products
