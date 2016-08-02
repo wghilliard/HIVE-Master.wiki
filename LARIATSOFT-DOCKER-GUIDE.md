@@ -32,7 +32,9 @@ Docker Quick Reference: https://docs.docker.com/engine/reference/run/
 	$ setup mrb
 
 	$ setup ninja v1_6_0a
+
 	$ setup lariatsoft v04_35_00 -q e9:prof
+
 	$ source ./dev/localProducts_lariatsoft_v04_35_00_e9_prof/setup
 
 3. (Optional) Make an out directory:
