@@ -30,5 +30,7 @@ Scientific Linux 6
 `$ mrb newDev`
 
 `$ source /products/dev/localProducts_lariatsoft_v06_00_01_e10_prof/setup`
+
 `$ cd ./srcs`
+
 `$ mrb gitCheckout -t v06_00_01 -b feature/asaadi_imageWork http://cdcvs.fnal.gov/projects/lariatsoft`
